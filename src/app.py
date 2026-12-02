@@ -1,5 +1,5 @@
 def lambda_handler(event, context):
     return {
         "statusCode": 200,
-        "body": "Hello from AWS Lambda CI/CD!"
+        "body": "Hello from AWS Lambda CI/CD! v2"
     }
