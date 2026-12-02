@@ -15,4 +15,4 @@ def test_lambda_handler():
     response = lambda_handler({}, None)
 
     assert response["statusCode"] == 200
-    assert response["body"] == "Hello from AWS Lambda CI/CD!"
+    assert response["body"] == "Hello from AWS Lambda CI/CD! v2"
